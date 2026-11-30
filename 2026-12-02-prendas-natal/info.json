@@ -1,0 +1,39 @@
+{
+  "_nota": "Lido pelo site/gerar.py. Só aparece no site depois de publicar_em (hora de Lisboa).",
+  "titulo": "Faltam 23 dias para o Natal: o plano de prendas",
+  "tipo": "Faz comigo",
+  "publicar_em": "2026-12-02T12:30",
+  "capa": "capa-prendas-natal.jpg",
+  "resumo": "Faltam 23 dias para o Natal: dá o orçamento à IA e recebe o plano de prendas da família toda numa tabela.",
+  "pontos": [
+    "💸 Diz o orçamento e quem são",
+    "🧾 Recebe a tabela de ideias",
+    "🎨 Pede uma ideia feita por ti",
+    "💡 Confirma os preços na loja"
+  ],
+  "prompts": [
+    {
+      "titulo": "Plano de prendas de Natal",
+      "texto": "Ajuda-me com as prendas de Natal. Tenho [100 €] para [5] pessoas: [mãe, 60 anos, gosta de jardinagem; pai, gosta de cozinhar; avó; Rita, 12 anos; Tiago, 8 anos]. Para cada pessoa dá-me 3 ideias que caibam no orçamento, uma delas feita por mim. Faz uma tabela com a pessoa, a ideia e o preço aproximado. No fim, escolhe uma ideia por pessoa e confirma que o total não passa de [100 €]. Escreve em português de Portugal."
+    }
+  ],
+  "ferramentas": [
+    {
+      "nome": "ChatGPT",
+      "url": "https://chatgpt.com"
+    },
+    {
+      "nome": "Gemini",
+      "url": "https://gemini.google.com"
+    },
+    {
+      "nome": "Claude",
+      "url": "https://claude.ai"
+    },
+    {
+      "nome": "Copilot",
+      "url": "https://copilot.microsoft.com"
+    }
+  ],
+  "instagram_url": ""
+}
