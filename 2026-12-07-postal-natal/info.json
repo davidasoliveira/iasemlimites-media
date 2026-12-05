@@ -1,0 +1,31 @@
+{
+  "_nota": "Lido pelo site/gerar.py. Só aparece no site depois de publicar_em (hora de Lisboa).",
+  "titulo": "Postal de Natal com a tua foto",
+  "tipo": "Faz comigo",
+  "publicar_em": "2026-12-07T12:30",
+  "capa": "capa-postal-natal.jpg",
+  "resumo": "Junta uma foto da família e o Gemini faz-te um postal de Natal pronto a enviar. Grátis.",
+  "pontos": [
+    "📷 Junta uma foto (＋)",
+    "✍️ Cola o prompt",
+    "💌 Descarrega e envia",
+    "💡 Só fotos com autorização"
+  ],
+  "prompts": [
+    {
+      "titulo": "Postal de Natal a partir de uma foto",
+      "texto": "Transforma esta foto num postal de Natal: [sala com lareira e árvore], estilo [ilustração]. Mantém as pessoas parecidas com a foto. Escreve em cima \"[Boas Festas, Família Silva]\". Formato vertical."
+    }
+  ],
+  "ferramentas": [
+    {
+      "nome": "Gemini",
+      "url": "https://gemini.google.com"
+    }
+  ],
+  "fonte": {
+    "nome": "Ajuda do Gemini: criar e editar imagens",
+    "url": "https://support.google.com/gemini/answer/14286560"
+  },
+  "instagram_url": ""
+}
