@@ -1,0 +1,39 @@
+{
+  "_nota": "Lido pelo site/gerar.py. Só aparece no site depois de publicar_em (hora de Lisboa).",
+  "titulo": "Ceia de Natal sem stress: o horário do dia 24",
+  "tipo": "Faz comigo",
+  "publicar_em": "2026-12-05T12:30",
+  "capa": "capa-ceia-natal.jpg",
+  "resumo": "Ceia de Natal sem stress: dá o menu à IA e recebe o horário do dia 24 e a lista de compras.",
+  "pontos": [
+    "🍽️ Diz o menu e quantos são",
+    "⏰ Recebe o horário hora a hora",
+    "🛒 E a lista de compras",
+    "💡 Os tempos são estimativas"
+  ],
+  "prompts": [
+    {
+      "titulo": "Horário da ceia e lista de compras",
+      "texto": "Vou fazer a ceia de Natal para [10] pessoas: [bacalhau com todos, rabanadas e sonhos]. Jantamos às [20h] e só tenho [um forno e quatro bicos]. Faz-me um horário para o dia 24, hora a hora, a dizer o que fazer e quando. Diz-me o que posso adiantar no dia 23 e faz a lista de compras agrupada por secção do supermercado. Escreve em português de Portugal."
+    }
+  ],
+  "ferramentas": [
+    {
+      "nome": "ChatGPT",
+      "url": "https://chatgpt.com"
+    },
+    {
+      "nome": "Gemini",
+      "url": "https://gemini.google.com"
+    },
+    {
+      "nome": "Claude",
+      "url": "https://claude.ai"
+    },
+    {
+      "nome": "Copilot",
+      "url": "https://copilot.microsoft.com"
+    }
+  ],
+  "instagram_url": ""
+}
