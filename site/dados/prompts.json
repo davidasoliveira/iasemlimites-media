@@ -45,6 +45,11 @@
      "titulo": "Pedir testemunhos a clientes",
      "texto": "Quero pedir testemunhos a clientes satisfeitos de [negócio]. Escreve uma mensagem curta para WhatsApp e outra para email que peçam a opinião sem pressão, com 3 perguntas simples que ajudem o cliente a escrever (o problema que tinha, o que mudou, a quem recomendaria) e um pedido de autorização para publicar.",
      "adicionado": "2026-11-18"
+    },
+    {
+     "titulo": "Publicação para o fim do ano",
+     "texto": "Quero fechar o ano com uma publicação de agradecimento para os clientes de [negócio]. Escreve 3 versões curtas (emotiva, divertida e simples) que falem do que aconteceu este ano sem números inventados, agradeçam de forma sincera e terminem com uma pergunta que convide a comentar.",
+     "adicionado": "2026-12-05"
     }
    ]
   },
@@ -278,6 +283,11 @@
      "titulo": "Escala de turnos justa",
      "texto": "Tenho de organizar os turnos de [n.º] pessoas para [período]. Regras: [horário de abertura, folgas obrigatórias, preferências de cada pessoa]. Propõe uma escala em tabela que distribua fins de semana e feriados de forma equilibrada e assinala os pontos onde as regras entram em conflito, para eu decidir.",
      "adicionado": "2026-11-18"
+    },
+    {
+     "titulo": "Mensagem de boas-festas à equipa",
+     "texto": "Escreve uma mensagem de boas-festas para a minha equipa de [número] pessoas em [empresa]. Deve agradecer o esforço do ano com 2 ou 3 exemplos concretos que te vou dar, ser calorosa sem exageros e caber num email curto. Antes de escrever, pergunta-me os exemplos.",
+     "adicionado": "2026-12-05"
     }
    ]
   },
@@ -320,6 +330,11 @@
      "titulo": "Responder a um pedido de reembolso",
      "texto": "Um cliente pede reembolso por [motivo]. A nossa política é [resume a política]. Escreve uma resposta educada e clara que explique o que podemos fazer, os passos seguintes e o prazo. Se o pedido não cumprir a política, propõe uma alternativa razoável sem soar a recusa seca.",
      "adicionado": "2026-11-18"
+    },
+    {
+     "titulo": "Horário especial das festas",
+     "texto": "Preciso de avisar os clientes de [negócio] sobre o horário especial do Natal e Ano Novo: [dias e horas]. Escreve um aviso para a porta, um texto para o Instagram e uma resposta automática para WhatsApp, todos claros, com as datas bem visíveis e a forma de contacto em caso de urgência.",
+     "adicionado": "2026-12-05"
     }
    ]
   },
@@ -367,6 +382,11 @@
      "titulo": "Preparar uma reunião que acaba a horas",
      "texto": "Vou ter uma reunião de [duração] sobre [tema] com [quem]. Cria uma agenda com tempos para cada ponto, o objetivo de cada um (informar, discutir ou decidir), o que cada pessoa deve trazer preparado e uma lista de decisões a tomar antes de terminar.",
      "adicionado": "2026-11-18"
+    },
+    {
+     "titulo": "Balanço do ano do meu negócio",
+     "texto": "Ajuda-me a fazer o balanço do ano de [negócio]. Faz-me perguntas, uma de cada vez, sobre o que correu bem, o que correu mal, o que aprendi e o que quero mudar. No fim, junta as respostas num resumo de uma página com 3 prioridades para o próximo ano.",
+     "adicionado": "2026-12-05"
     }
    ]
   },
@@ -409,6 +429,11 @@
      "titulo": "Mapa mental de um capítulo",
      "texto": "Vou colar um capítulo sobre [tema]. Organiza-o num mapa mental em texto: ideia central, 4 a 6 ramos principais e 2 a 3 pontos por ramo, com palavras-chave curtas. No fim, indica as 3 ligações entre ramos que mais costumam sair em exame. [cola o texto]",
      "adicionado": "2026-11-18"
+    },
+    {
+     "titulo": "Rever a matéria nas férias",
+     "texto": "Tenho [dias] de férias e preciso de rever [disciplina] para os testes de janeiro. Faz um plano leve, com sessões de 30 a 45 minutos, dias de descanso no Natal e no Ano Novo, e para cada sessão indica o tema, o tipo de exercício e uma pergunta para testar se percebi.",
+     "adicionado": "2026-12-05"
     }
    ]
   },
@@ -612,6 +637,11 @@
      "titulo": "Tabela para comparar opções",
      "texto": "Estou a comparar [opções]. Faz uma tabela com preço, o que inclui, despesas mensais, limitações, durabilidade (quando fizer sentido) e custos extra. Assinala o que devo confirmar porque pode mudar a decisão.",
      "adicionado": "2026-11-13"
+    },
+    {
+     "titulo": "Prendas dentro do orçamento",
+     "texto": "Tenho [valor] para as prendas de Natal e esta lista de pessoas: [nomes e gostos]. Distribui o orçamento de forma equilibrada, sugere 2 ideias por pessoa dentro do valor e diz-me o que comprar primeiro para evitar gastos de última hora. Não inventes preços: dá intervalos e diz-me onde confirmar.",
+     "adicionado": "2026-12-05"
     }
    ]
   },
@@ -798,6 +828,11 @@
      "titulo": "Preparar o Natal com tempo",
      "texto": "Quero organizar o Natal deste ano sem correrias. Somos [n.º de pessoas] e o orçamento é [valor]. Cria um plano semana a semana até 24 de dezembro com presentes, compras para a consoada, decoração e tarefas da casa, e uma lista de quem faz o quê. Junta 3 ideias para poupar sem perder o espírito.",
      "adicionado": "2026-11-25"
+    },
+    {
+     "titulo": "Objetivos para o novo ano que se cumprem",
+     "texto": "Quero definir objetivos para o próximo ano sem desistir em fevereiro. Pergunta-me o que quero mudar, ajuda-me a escolher no máximo 3 objetivos, transforma cada um num hábito pequeno e semanal e sugere uma forma simples de acompanhar o progresso.",
+     "adicionado": "2026-12-05"
     }
    ]
   }
