@@ -1,0 +1,31 @@
+{
+  "_nota": "Lido pelo site/gerar.py. Só aparece no site depois de publicar_em (hora de Lisboa).",
+  "titulo": "Faz comigo, Ep. 7: a IA a trabalhar por ti",
+  "tipo": "Faz comigo",
+  "publicar_em": "2026-12-06T12:30",
+  "capa": "capa-faz-comigo-ep7-deep-research.jpg",
+  "resumo": "Do zero a mestre, Ep. 7: o Deep Research do Gemini pesquisa por ti e entrega um relatório com fontes. Grátis e disponível em Portugal.",
+  "pontos": [
+    "🔎 Adicionar ficheiros › Deep Research",
+    "📝 Vê e edita o plano",
+    "▶ Iniciar pesquisa: 5 a 10 min",
+    "🔗 Confirma nas fontes"
+  ],
+  "prompts": [
+    {
+      "titulo": "Comparar viagens com Deep Research",
+      "texto": "Vou de [Lisboa] a [Madrid] a [27 de dezembro]. Comboio, autocarro ou avião? Compara preço, tempo de viagem e bagagem, e diz-me os custos escondidos de cada um. No fim, faz uma tabela e recomenda a melhor opção para [2 adultos com uma mala cada]. Escreve em português de Portugal."
+    }
+  ],
+  "ferramentas": [
+    {
+      "nome": "Gemini",
+      "url": "https://gemini.google.com"
+    }
+  ],
+  "fonte": {
+    "nome": "Ajuda do Gemini: Deep Research",
+    "url": "https://support.google.com/gemini/answer/15719111"
+  },
+  "instagram_url": ""
+}
