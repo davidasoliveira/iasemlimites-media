@@ -1,0 +1,39 @@
+{
+  "_nota": "Lido pelo site/gerar.py. Só aparece no site depois de publicar_em (hora de Lisboa).",
+  "titulo": "Carta que não percebes? Tira-lhe uma foto",
+  "tipo": "Faz comigo",
+  "publicar_em": "2026-12-08T12:30",
+  "capa": "capa-carta-foto.jpg",
+  "resumo": "Carta ou fatura que não percebes? Tira-lhe uma foto e a IA explica-te em palavras simples o que é, quanto pagas e até quando.",
+  "pontos": [
+    "🙈 Tapa o NIF e a morada",
+    "📷 Junta a foto a uma IA grátis",
+    "📝 Recebe o resumo simples",
+    "🔍 Confirma na carta original"
+  ],
+  "prompts": [
+    {
+      "titulo": "Explicar uma carta",
+      "texto": "Explica-me esta carta em palavras simples. Diz-me o que é, quanto tenho de pagar, até quando e o que devo fazer. Se houver alguma coisa estranha ou letras pequenas importantes, avisa-me. Escreve em português de Portugal."
+    }
+  ],
+  "ferramentas": [
+    {
+      "nome": "ChatGPT",
+      "url": "https://chatgpt.com"
+    },
+    {
+      "nome": "Gemini",
+      "url": "https://gemini.google.com"
+    },
+    {
+      "nome": "Claude",
+      "url": "https://claude.ai"
+    },
+    {
+      "nome": "Copilot",
+      "url": "https://copilot.microsoft.com"
+    }
+  ],
+  "instagram_url": ""
+}
