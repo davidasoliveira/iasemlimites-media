@@ -1,0 +1,39 @@
+{
+  "_nota": "Lido pelo site/gerar.py. Só aparece no site depois de publicar_em (hora de Lisboa).",
+  "titulo": "Dezembro sem sustos: faz o teu orçamento com a IA",
+  "tipo": "Faz comigo",
+  "publicar_em": "2026-12-09T12:30",
+  "capa": "capa-orcamento-dezembro.jpg",
+  "resumo": "Dezembro sem sustos: dá à IA o que ganhas e o que vais gastar e recebe o orçamento do mês, onde cortar e quanto guardar para janeiro.",
+  "pontos": [
+    "💶 Diz o que ganhas e gastas",
+    "📊 Recebe a tabela do mês",
+    "✂️ Vê onde podes cortar",
+    "🧮 Confirma na calculadora"
+  ],
+  "prompts": [
+    {
+      "titulo": "Orçamento de dezembro",
+      "texto": "Ganho [1400 €] por mês. Em dezembro tenho estas despesas: [contas fixas 820 €, prendas 150 €, ceia e jantares 180 €, outras 160 €]. Faz-me uma tabela com o orçamento de dezembro, diz-me onde posso cortar sem estragar o Natal e quanto devo guardar para as contas de janeiro. Escreve em português de Portugal."
+    }
+  ],
+  "ferramentas": [
+    {
+      "nome": "ChatGPT",
+      "url": "https://chatgpt.com"
+    },
+    {
+      "nome": "Gemini",
+      "url": "https://gemini.google.com"
+    },
+    {
+      "nome": "Claude",
+      "url": "https://claude.ai"
+    },
+    {
+      "nome": "Copilot",
+      "url": "https://copilot.microsoft.com"
+    }
+  ],
+  "instagram_url": ""
+}
